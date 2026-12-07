@@ -1,6 +1,8 @@
 *.exe
 *.ninja
 *.cmake
+*.ninja_log
+*.ninja_deps
 CMakeCache.txt
 CMakeFiles/
 _deps/
