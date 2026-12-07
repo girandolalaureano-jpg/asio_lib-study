@@ -1,0 +1,10 @@
+CMakeFiles/
+*.cmake
+*.exe
+*.ninja
+*.ninja_deps
+*.ninja_log
+bin/external/asio-build
+bin/external/asio-src
+bin/external/asio-tmp
+CMakeCache.txt
